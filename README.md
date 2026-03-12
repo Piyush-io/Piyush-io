@@ -1,27 +1,23 @@
 # hey, i'm piyush
 
-final year cse @ mait delhi · 9.0 cgpa · building things i find interesting
+final year cse · building things i find interesting
 
 ---
 
 ### what i'm into
 
-- **rust** — search engines, cli tools, systems stuff
-- **llms & agents** — agentic frameworks, retrieval systems, fine-tuning
-- **ml** — pytorch, transformers, the math behind it all
-- **f1** — the engineering, the strategy, the precision. max or nothing.
-- **neuroscience** — how the brain works is more interesting than most code
+- **rust** — search engines, cli tools (only working knowledge of rust though)
+- **llms & agents** — agentic applications, retrieval systems, fine-tuning
+- **ml** — mlx, pytorch, transformers, the math behind it all
 
-### things i've built
+### things I start to build and did not finish
 
 | project | what it is |
 |---------|-----------|
 | [weaver](https://github.com/Piyush-io/cudllm) | llm-guided gpu kernel synthesis with iterative refinement and rag |
 | [search engine](https://github.com/Piyush-io/search_engine) | full-text search engine written in rust |
-| [trail](https://github.com/Piyush-io/Trail) | rust cli that tracks todos and functions across codebases |
 | [serene](https://github.com/Piyush-io/zen-reading-platform) | distraction-free reading platform with ai insights |
-| [gis-agent](https://github.com/Piyush-io/gis-agent) | ai agent for geospatial data analysis |
-| [befeynman](https://github.com/Piyush-io/befeynman) | learn anything by teaching it to an ai that asks you questions |
+| [trail](https://github.com/Piyush-io/Trail) | rust cli that tracks todos and functions across codebases |
 
 ### currently
 
